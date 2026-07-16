@@ -32,6 +32,14 @@ export const pages = [
     eyebrow: 'Django',
     title: 'Jinja Templates',
     prev: { label: 'Django Intro', to: '/' },
+    next: { label: 'Apps in Django', to: '/apps' },
+  },
+  {
+    slug: 'apps',
+    path: '/apps',
+    eyebrow: 'Django',
+    title: 'Apps in Django',
+    prev: { label: 'Jinja Templates', to: '/jinja-templates' },
     next: { label: 'Tailwind Integration', to: '/tailwind-integration' },
   },
   {
@@ -39,7 +47,15 @@ export const pages = [
     path: '/tailwind-integration',
     eyebrow: 'Django',
     title: 'Tailwind Integration',
-    prev: { label: 'Jinja Templates', to: '/jinja-templates' },
+    prev: { label: 'Apps in Django', to: '/apps' },
+    next: { label: 'Admin Panel', to: '/admin-panel' },
+  },
+  {
+    slug: 'admin-panel',
+    path: '/admin-panel',
+    eyebrow: 'Django',
+    title: 'Admin Panel',
+    prev: { label: 'Tailwind Integration', to: '/tailwind-integration' },
     next: { label: 'Models', to: '/models' },
   },
   {
@@ -47,7 +63,7 @@ export const pages = [
     path: '/models',
     eyebrow: 'Django',
     title: 'Models',
-    prev: { label: 'Tailwind Integration', to: '/tailwind-integration' },
+    prev: { label: 'Admin Panel', to: '/admin-panel' },
     next: { label: 'Relationships & Forms', to: '/relationships-forms' },
   },
   {

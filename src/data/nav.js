@@ -15,10 +15,11 @@ export const navTree = [
     label: 'Django',
     defaultOpen: true,
     items: [
-      { label: 'Welcome', href: '#' },
       { label: 'Django Intro', to: '/' },
       { label: 'Jinja Templates', to: '/jinja-templates' },
+      { label: 'Apps in Django', to: '/apps' },
       { label: 'Tailwind Integration', to: '/tailwind-integration' },
+      { label: 'Admin Panel', to: '/admin-panel' },
       { label: 'Models', to: '/models' },
     ],
   },
