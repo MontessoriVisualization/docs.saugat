@@ -115,7 +115,7 @@ export default function DjangoIntro() {
         ]}
       />
       <p>With the environment active, install Django using pip:</p>
-      <CodeBlock filename="Terminal" lang="bash" code={`pip install django\npip install -r requirements.txt`} />
+      <CodeBlock filename="Terminal" lang="bash" code={`python -m pip install django\npip install -r requirements.txt`} />
 
       <h2 id="django-project">Django Project</h2>
       <p>
